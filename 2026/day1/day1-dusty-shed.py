@@ -33,3 +33,11 @@ def return_answer():
     print(ans)
 
 return_answer()
+
+# Part 2 Answer
+
+ans2 = 1
+for i, v in enumerate(id_counter.most_common()[-3:]):
+    ans2 *= int(v[0])
+
+print(ans2)
